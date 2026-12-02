@@ -160,8 +160,11 @@ Beyond professional work, I'm expanding my knowledge of system design and AI-ena
 
 | Project | What it is | My contribution | Stack |
 |---|---|---|---|
-| **Multi-Tenant Restaurant POS SaaS** | Restaurant management backend covering staff, menus, inventory, tables, orders, kitchen tickets, payments, and subscriptions | Modular APIs, tenant isolation, authentication, transactional checkout, inventory synchronization, payment integrations, real-time notifications | NestJS · TypeScript · Prisma · PostgreSQL · Socket.IO · Docker |
+| **Multi-Tenant Restaurant POS SaaS** | Restaurant management backend covering staff, menus, inventory, tables, orders, kitchen tickets, payments, and subscriptions | Modular APIs, tenant isolation, authentication, transactional checkout, inventory synchronization, payment integrations, and real-time notifications | NestJS · TypeScript · Prisma · PostgreSQL · Socket.IO · Docker |
 | **BiteDrop — Food Truck Discovery & Booking** | Mobile app backend for finding nearby food trucks and booking them for events | Radius-based discovery with GiST spatial indexes, vendor onboarding and expiring quotes, Stripe Connect payments and refunds with webhook deduplication, push notifications, and QR check-ins | NestJS · TypeScript · Prisma · PostgreSQL · PostGIS · Stripe Connect · Firebase Cloud Messaging |
+| **Tonática — Spanish Learning Platform** | Spanish tutoring platform with a public landing page and a learning studio for students, tutors, and administrators | Full-stack development across tutor availability, student lesson booking, and role-based dashboards | React · Vite · NestJS · TypeScript · Prisma · PostgreSQL · Docker |
+
+**Tonática live** · [Public landing page](https://tonatica.com/landing) · [Learning studio](https://tonatica.com/)
 
 <details>
 <summary><b>Flagship engineering work — in more depth</b></summary>
@@ -169,6 +172,8 @@ Beyond professional work, I'm expanding my knowledge of system design and AI-ena
 <br>
 
 **Multi-Tenant Restaurant POS SaaS** — developed a modular backend with tenant-isolated data access, JWT authentication, and role-based authorization. Implemented transactional checkout and inventory synchronization, integrated payment providers, and developed real-time notifications with Socket.IO. Used Docker for containerized deployment.
+
+**Tonática — Spanish Learning Platform** — worked on the lesson booking flow from tutor availability through student reservations and contributed to separate dashboards for students, tutors, and administrators.
 
 </details>
 
