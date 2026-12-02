@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1200&color=0EA5E9&center=true&vCenter=true&width=780&lines=Backend-focused+full-stack+developer%3BNode.js+%2F+NestJS+%2F+Next.js+%2F+TypeScript%3BBuilding+reliable+APIs+and+maintainable+systems%3B15%2B+projects+%2F+4%2B+production-level+applications" alt="Animated developer introduction" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-arifdev257-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arifdev257)
+[![GitHub](https://img.shields.io/badge/GitHub-arif6123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arif6123)
 ![Location](https://img.shields.io/badge/Dhaka-Bangladesh-006A4E?style=for-the-badge&logo=googlemaps&logoColor=white)
 <!-- Replace placeholders and uncomment these contact badges before publishing:
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
@@ -214,7 +214,7 @@ Beyond professional work, I'm expanding my knowledge of distributed systems, mic
 
 I'm interested in backend and full-stack engineering opportunities where I can contribute to reliable software and continue growing as an engineer.
 
-💻 [GitHub](https://github.com/arifdev257)
+💻 [GitHub](https://github.com/arif6123)
 <!-- Add your verified email, LinkedIn, and public portfolio links here. -->
 
 <sub>Backend engineering · Full-stack development · System design · Continuous learning</sub>
