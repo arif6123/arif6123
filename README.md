@@ -29,13 +29,12 @@ I'm a backend-focused full-stack developer with **1+ years of professional exper
 
 My work spans database modelling, REST API development, authentication and authorization, payment integrations, real-time features, and full-stack application development. I work primarily with **TypeScript, Node.js, NestJS, Express.js, React, and Next.js**, with a particular interest in maintainable backend architecture and practical system design.
 
-Beyond professional work, I'm expanding my knowledge of distributed systems, microservices, and AI-enabled applications through hands-on projects. I value clear code, sensible abstractions, and engineering decisions that address real product requirements without unnecessary complexity.
+Beyond professional work, I'm expanding my knowledge of system design and AI-enabled applications through hands-on projects. I value clear code, sensible abstractions, and engineering decisions that address real product requirements without unnecessary complexity.
 
 ## Right Now
 
 - 🏢 Professional experience as a **Full-Stack Developer at Softvence Agency** — with a backend engineering focus
 - 🧱 Exploring modular backend architecture, multi-tenancy, and reliable transaction workflows
-- 🏥 Developing my microservices skills through **Medicore HMS**, a hospital management system learning project
 - 🤖 Learning **RAG, LangChain, vector databases, and LLM integration** with JavaScript and TypeScript
 - 💼 Open to backend and full-stack engineering opportunities
 
@@ -58,7 +57,7 @@ Beyond professional work, I'm expanding my knowledge of distributed systems, mic
 |---|---|
 | 2021 – Jan 2025 | B.Sc. in Computer Science & Engineering, University of Asia Pacific (UAP) · GPA: 3.37/4.00 |
 | Professional experience · 1+ years | Full-Stack Developer, Softvence Agency — contributed to 15+ projects across production applications and MVPs |
-| Current learning | Advanced backend architecture, distributed systems, NestJS microservices, Next.js full-stack development, and AI integration |
+| Current learning | Advanced backend architecture, system design, Next.js full-stack development, and AI integration |
 
 ---
 
@@ -120,7 +119,6 @@ Beyond professional work, I'm expanding my knowledge of distributed systems, mic
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-334155?style=for-the-badge)
 
 <details>
 <summary><b>🧰 Full toolbox — click to expand</b></summary>
@@ -141,7 +139,7 @@ Beyond professional work, I'm expanding my knowledge of distributed systems, mic
 
 **Architecture & practice:** Modular architecture · REST APIs · multi-tenancy · RBAC · authentication and authorization · separation of concerns · maintainable code
 
-**Currently exploring:** Microservices · distributed systems · API gateways · load balancing · Redis · RAG · embeddings · chunking · vector databases · pgvector · Chroma · LangChain · LangGraph
+**Currently exploring:** System design · API gateways · load balancing · Redis · RAG · embeddings · chunking · vector databases · pgvector · Chroma · LangChain · LangGraph
 
 </details>
 
@@ -153,7 +151,6 @@ Beyond professional work, I'm expanding my knowledge of distributed systems, mic
 
 | Project | What it is | Stack / planned stack | Status |
 |---|---|---|---|
-| **Medicore HMS** | Hospital management system exploring service boundaries, appointment booking, and payment workflows suited to Bangladesh | NestJS · TypeScript · microservices | Learning project, initialized |
 | **StudyBuddy** | AI-assisted study platform designed around document upload, question answering, summaries, quizzes, and source citations | TypeScript · LangChain · RAG · Chroma | Planned learning project |
 | **Developer Portfolio** | Personal portfolio showcasing engineering experience, technical skills, and selected projects | Next.js · React · Tailwind CSS | Portfolio development |
 
