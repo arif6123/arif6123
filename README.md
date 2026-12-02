@@ -147,12 +147,10 @@ Beyond professional work, I'm expanding my knowledge of system design and AI-ena
 
 ## Featured Work
 
-### Personal projects & learning initiatives
-
 | Project | What it is | Stack / planned stack | Status |
 |---|---|---|---|
-| **StudyBuddy** | AI-assisted study platform designed around document upload, question answering, summaries, quizzes, and source citations | TypeScript · LangChain · RAG · Chroma | Planned learning project |
-| **Developer Portfolio** | Personal portfolio showcasing engineering experience, technical skills, and selected projects | Next.js · React · Tailwind CSS | Portfolio development |
+| **EduTech** | Full-stack learning platform with courses, scheduled exams, automated scoring, and AI-generated MCQs grounded in NCTB content. Includes cited curriculum sources, question reuse, Stripe payments, and student credits. | React · TypeScript · RTK Query · Express.js · Prisma · PostgreSQL · pgvector · Gemini · Stripe. Redis-backed workers and rate limiting planned. | In development |
+| **KnowledgeOS** | Multi-tenant AI knowledge workspace for document management, semantic search, cited question answering, research, and task workflows. | Next.js · TypeScript · PostgreSQL · Prisma · pgvector · AI SDK | In development |
 
 <!-- Add verified repository links to project titles once public. -->
 
