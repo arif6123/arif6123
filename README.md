@@ -195,16 +195,6 @@ Beyond professional work, I'm expanding my knowledge of system design and AI-ena
 
 ---
 
-## Achievements
-
-- **1st Place** — Ideathon 2.1
-- **2nd Place** — Inter-University Mathematics Competition
-- **Bronze Honour** — International Youth Math Challenge (IYMC), 2023
-- **Bronze Medal** — International Astronomy and Astrophysics Competition (IAAC)
-- **Participant** — ACM-ICPC Dhaka Regional
-
----
-
 <div align="center">
 
 ### Let's build something
