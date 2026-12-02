@@ -161,7 +161,7 @@ Beyond professional work, I'm expanding my knowledge of system design and AI-ena
 | Project | What it is | My contribution | Stack |
 |---|---|---|---|
 | **Multi-Tenant Restaurant POS SaaS** | Restaurant management backend covering staff, menus, inventory, tables, orders, kitchen tickets, payments, and subscriptions | Modular APIs, tenant isolation, authentication, transactional checkout, inventory synchronization, payment integrations, real-time notifications | NestJS · TypeScript · Prisma · PostgreSQL · Socket.IO · Docker |
-| **Production web applications & MVPs** | Commercial web applications across different product requirements | Backend and full-stack features, APIs, authentication, payments, and real-time functionality | Node.js · Express.js · React · Next.js · MongoDB · Tailwind CSS |
+| **BiteDrop — Food Truck Discovery & Booking** | Mobile app backend for finding nearby food trucks and booking them for events | Radius-based discovery with GiST spatial indexes, vendor onboarding and expiring quotes, Stripe Connect payments and refunds with webhook deduplication, push notifications, and QR check-ins | NestJS · TypeScript · Prisma · PostgreSQL · PostGIS · Stripe Connect · Firebase Cloud Messaging |
 
 <details>
 <summary><b>Flagship engineering work — in more depth</b></summary>
